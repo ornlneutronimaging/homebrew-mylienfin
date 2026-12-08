@@ -1,13 +1,13 @@
-# mThinLinc
+# MyLienFin
 
-**An Apple Silicon native ThinLinc client for macOS.** Your Linux analysis
+**Independent Mac client for ThinLinc servers.** Your Linux analysis
 desktop, on your Mac: sharp on Retina displays, with files, clipboard and
 windows that behave like the rest of macOS.
 
 ![Linux applications from a ThinLinc session, each in its own Mac window](images/hero.png)
 
 ```sh
-brew install --cask ornlneutronimaging/mthinlinc/mthinlinc
+brew install --cask ornlneutronimaging/mylienfin/mylienfin
 ```
 
 ## Highlights
@@ -39,44 +39,47 @@ modes, keyboard guide and server load in the title bar.
 
 ![The Linux desktop in a Mac window](images/desktop.png)
 
-**The library.** One card per server, with its state and the last view
-of its desktop.
-
-![Server cards in the library](images/library.png)
-
-**First run.** A short welcome adds your server and asks how desktops
-should open.
-
-![The welcome, choosing how desktops open](images/welcome.png)
-
 ## Requirements
 
 - macOS 14 Sonoma or later
 - Apple Silicon
 - A ThinLinc server you can sign in to
 
-## Update
+## Upgrade from mThinLinc 1.0.2
+
+If you installed from the old tap, quit mThinLinc and run:
+
+```sh
+brew tap ornlneutronimaging/mylienfin
+brew reinstall --cask ornlneutronimaging/mylienfin/mylienfin
+```
+
+Homebrew replaces the old app bundle. Leave `--zap` off so your saved servers
+and preferences are available when you first open MyLienFin. If macOS asks,
+allow access to import your saved passwords.
+
+## Update MyLienFin
 
 ```sh
 brew update
-brew upgrade --cask ornlneutronimaging/mthinlinc/mthinlinc
+brew upgrade --cask ornlneutronimaging/mylienfin/mylienfin
 ```
 
 ## Uninstall
 
 ```sh
-brew uninstall --cask ornlneutronimaging/mthinlinc/mthinlinc
-brew untap ornlneutronimaging/mthinlinc
+brew uninstall --cask ornlneutronimaging/mylienfin/mylienfin
+brew untap ornlneutronimaging/mylienfin
 ```
 
 Add `--zap` to the uninstall to also remove saved servers and settings.
-Saved passwords stay in the login keychain under "app.mthinlinc.ssh".
+Saved passwords stay in the login keychain under `app.mylienfin.ssh`. After an upgrade, the original `app.mthinlinc.ssh` items and 1.0.2 settings also remain.
 
 ## Releases and defects
 
 Each release is listed under Releases with what changed. Report a
-defect under Issues with the version from mThinLinc → About and the
+defect under Issues with the version from MyLienFin → About and the
 report from the Connection Log window's Save Report… button.
 
-mThinLinc is not affiliated with Cendio AB. ThinLinc is a trademark of
+MyLienFin is not affiliated with Cendio AB. ThinLinc is a trademark of
 Cendio AB.
