@@ -1,6 +1,6 @@
 cask "mylienfin" do
-  version "1.1.1"
-  sha256 "11002ff65069e6a76dafec4a231ae6372227deac13c33dd89104262d6cd589fe"
+  version "1.1.2"
+  sha256 "8f60b78ca4642ff61626c57ee7f60e2fc83bf03a351fd88d31d76b8dede547b3"
 
   url "https://github.com/ornlneutronimaging/homebrew-mylienfin/releases/download/v#{version}/MyLienFin-#{version}.zip"
   name "MyLienFin"
